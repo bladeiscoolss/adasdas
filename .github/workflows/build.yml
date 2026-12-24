@@ -12,8 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.8.0
-      - run: gradle build
+      - run: gradle build -p automine
       - uses: actions/upload-artifact@v4
         with:
           name: automine-jar
-          path: build/libs/*.jar
+          path: automine/build/libs/*.jar
