@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "automine",
+  "version": "1.0.0",
+  "name": "AutoMine",
+  "description": "Singleplayer only. Press J to walk around and mine stone, cobblestone and coal ore.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.enderdev.automine.AutoMineClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
